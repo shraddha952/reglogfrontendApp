@@ -1,0 +1,305 @@
+
+.wonderbot-container {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  z-index: 9999;
+  font-family: 'Nunito', sans-serif;
+}
+
+/* Floating Button */
+
+.wonderbot-floating-button {
+  width: 65px;
+  height: 65px;
+  border: none;
+  border-radius: 50%;
+  background: #8064a8;
+  color: white;
+  font-size: 29px;
+  cursor: pointer;
+  box-shadow: 0 5px 20px rgba(57, 48, 79, 0.3);
+  position: relative;
+  transition: 0.3s ease;
+}
+
+.wonderbot-floating-button:hover {
+  transform: scale(1.08);
+  background: #684b91;
+}
+
+.wonderbot-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wonderbot-notification {
+  position: absolute;
+  width: 13px;
+  height: 13px;
+  background: #55c987;
+  border: 2px solid white;
+  border-radius: 50%;
+  top: 3px;
+  right: 4px;
+}
+
+/* Chat Window */
+
+.wonderbot-window {
+  width: 360px;
+  height: 530px;
+  max-height: calc(100vh - 40px);
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 8px 35px rgba(57, 48, 79, 0.22);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  animation: wonderbot-open 0.25s ease;
+}
+
+@keyframes wonderbot-open {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Header */
+
+.wonderbot-header {
+  background: #8064a8;
+  color: white;
+  padding: 17px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.wonderbot-header-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.wonderbot-avatar {
+  width: 43px;
+  height: 43px;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 25px;
+}
+
+.wonderbot-header h3 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.wonderbot-header p {
+  margin: 4px 0 0;
+  font-size: 11px;
+  color: #eee5f8;
+}
+
+.wonderbot-online-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #67e49a;
+  margin-right: 5px;
+}
+
+.wonderbot-header-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.wonderbot-header-actions button {
+  background: transparent;
+  color: white;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 2px 5px;
+}
+
+/* Messages Area */
+
+.wonderbot-messages {
+  flex: 1;
+  padding: 16px;
+  overflow-y: auto;
+  background: #fffafc;
+}
+
+.wonderbot-date {
+  text-align: center;
+  font-size: 11px;
+  color: #999;
+  margin-bottom: 18px;
+}
+
+.wonderbot-message-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.wonderbot-message-row.user {
+  justify-content: flex-end;
+}
+
+.wonderbot-small-avatar {
+  width: 27px;
+  height: 27px;
+  border-radius: 50%;
+  background: #eee6f7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  flex-shrink: 0;
+}
+
+.wonderbot-message {
+  max-width: 82%;
+  padding: 11px 13px;
+  border-radius: 13px;
+  font-size: 13px;
+  line-height: 1.6;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.wonderbot-message.bot {
+  background: #eee7f7;
+  color: #39304f;
+  border-bottom-left-radius: 3px;
+}
+
+.wonderbot-message.user {
+  background: #8064a8;
+  color: white;
+  border-bottom-right-radius: 3px;
+}
+
+/* Suggested Questions */
+
+.wonderbot-suggestions {
+  margin-top: 15px;
+}
+
+.wonderbot-suggestions p {
+  font-size: 12px;
+  font-weight: 800;
+  color: #39304f;
+  margin-bottom: 10px;
+}
+
+.wonderbot-suggestions button {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: left;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  background: white;
+  color: #684b91;
+  border: 1px solid #e4d8f0;
+  border-radius: 9px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.wonderbot-suggestions button:hover {
+  background: #f1eafa;
+  border-color: #8064a8;
+}
+
+.wonderbot-suggestions button span {
+  font-size: 19px;
+}
+
+/* Input Area */
+
+.wonderbot-input-area {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px;
+  background: white;
+  border-top: 1px solid #eee;
+}
+
+.wonderbot-input-area input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 22px;
+  outline: none;
+  font-size: 13px;
+  font-family: inherit;
+}
+
+.wonderbot-input-area input:focus {
+  border-color: #8064a8;
+}
+
+.wonderbot-input-area button {
+  width: 39px;
+  height: 39px;
+  border: none;
+  border-radius: 50%;
+  background: #8064a8;
+  color: white;
+  font-size: 19px;
+  cursor: pointer;
+}
+
+.wonderbot-input-area button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.wonderbot-footer {
+  text-align: center;
+  padding: 7px;
+  font-size: 10px;
+  color: #999;
+  background: white;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 480px) {
+  .wonderbot-container {
+    right: 14px;
+    bottom: 14px;
+  }
+
+  .wonderbot-window {
+    width: calc(100vw - 28px);
+    height: min(530px, calc(100dvh - 35px));
+  }
+
+  .wonderbot-floating-button {
+    width: 58px;
+    height: 58px;
+  }
+}

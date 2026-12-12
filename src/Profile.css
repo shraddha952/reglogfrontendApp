@@ -1,0 +1,258 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.profile-container {
+  min-height: 100vh;
+  padding: 45px 20px;
+  background: #fffaf4;
+  font-family: 'Nunito', sans-serif;
+  color: #39304f;
+}
+
+.profile-header {
+  max-width: 650px;
+  margin: 0 auto 28px;
+}
+
+.profile-back {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  border: none;
+  background: transparent;
+  color: #665a78;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-bottom: 35px;
+}
+
+.profile-back:hover {
+  color: #a77b91;
+}
+
+.profile-eyebrow {
+  color: #b28b9d;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.profile-header h2 {
+  font-size: 32px;
+  margin: 0;
+  font-weight: 900;
+}
+
+.profile-subtitle {
+  color: #91879a;
+  font-size: 14px;
+  margin-top: 9px;
+}
+
+.profile-card {
+  max-width: 650px;
+  margin: auto;
+  padding: 35px;
+  background: #ffffff;
+  border: 1px solid #f0e8e9;
+  border-radius: 18px;
+  box-shadow: 0 10px 35px rgba(57, 48, 79, 0.06);
+}
+
+.profile-avatar {
+  width: 82px;
+  height: 82px;
+  margin: 0 auto 15px;
+  border-radius: 50%;
+  background: #f6e9ed;
+  color: #a77b91;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-name {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.profile-name h3 {
+  font-size: 21px;
+  font-weight: 900;
+  margin: 0 0 6px;
+}
+
+.profile-name p {
+  color: #968b9c;
+  font-size: 13px;
+  margin: 0;
+}
+
+.profile-divider {
+  height: 1px;
+  background: #f0e9eb;
+  margin-bottom: 25px;
+}
+
+.profile-field {
+  margin-bottom: 21px;
+}
+
+.profile-field label {
+  display: block;
+  color: #554b66;
+  font-size: 13px;
+  font-weight: 800;
+  margin-bottom: 9px;
+}
+
+.profile-input-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 15px;
+  min-height: 49px;
+  border: 1px solid #eee6e9;
+  border-radius: 10px;
+  background: #fffdfc;
+  color: #a58d9a;
+}
+
+.profile-input-wrap:focus-within {
+  border-color: #c69bad;
+}
+
+.profile-input-wrap input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #39304f;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.profile-input-wrap input[readonly] {
+  cursor: default;
+}
+
+.profile-field small {
+  display: block;
+  color: #a49aa5;
+  font-size: 11px;
+  margin-top: 6px;
+}
+
+.profile-edit-btn,
+.profile-save-btn,
+.profile-cancel-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 48px;
+  padding: 0 22px;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.profile-edit-btn {
+  width: 100%;
+  margin-top: 12px;
+  border: none;
+  background: #a77b91;
+  color: white;
+}
+
+.profile-edit-btn:hover,
+.profile-save-btn:hover {
+  background: #8f6379;
+}
+
+.profile-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.profile-save-btn {
+  flex: 1;
+  border: none;
+  background: #a77b91;
+  color: white;
+}
+
+.profile-cancel-btn {
+  border: 1px solid #e9dfe5;
+  background: white;
+  color: #665a78;
+}
+
+.profile-cancel-btn:hover {
+  background: #faf4f6;
+}
+
+.profile-actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.profile-error,
+.profile-success {
+  max-width: 650px;
+  margin: 0 auto 18px;
+  padding: 13px 16px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.profile-error {
+  background: #fff0ef;
+  color: #c04f4f;
+}
+
+.profile-success {
+  background: #edf8ef;
+  color: #397c4b;
+}
+
+.profile-status {
+  text-align: center;
+  padding: 80px 15px;
+  color: #665a78;
+  font-weight: 700;
+}
+
+@media (max-width: 600px) {
+  .profile-container {
+    padding: 25px 15px;
+  }
+
+  .profile-card {
+    padding: 25px 18px;
+  }
+
+  .profile-header h2 {
+    font-size: 27px;
+  }
+
+  .profile-actions {
+    flex-direction: column;
+  }
+
+  .profile-save-btn,
+  .profile-cancel-btn {
+    width: 100%;
+  }
+}

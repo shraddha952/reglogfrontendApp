@@ -1,0 +1,171 @@
+
+.admin-login-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fffaf4;
+  font-family: 'Nunito', sans-serif;
+  padding: 20px;
+}
+
+.admin-login-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 40px;
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 8px 35px rgba(57, 48, 79, 0.12);
+}
+
+.admin-login-card h1 {
+  color: #39304f;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.admin-login-card p {
+  color: #777;
+  text-align: center;
+  margin-bottom: 30px;
+  line-height: 1.5;
+}
+
+.admin-login-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-login-card label {
+  color: #39304f;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.admin-login-card input {
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-size: 15px;
+  outline: none;
+  font-family: inherit;
+}
+
+.admin-login-card input:focus {
+  border-color: #8064a8;
+  box-shadow: 0 0 0 2px rgba(128, 100, 168, 0.1);
+}
+
+.admin-login-card input[readonly] {
+  background: #f5f2f8;
+  cursor: not-allowed;
+}
+
+.admin-login-card button {
+  padding: 14px;
+  background: #8064a8;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-family: inherit;
+}
+
+.admin-login-card button:hover:not(:disabled) {
+  background: #684b91;
+}
+
+.admin-login-card button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Forgot Password Link */
+
+.forgot-password-link {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: -10px;
+  margin-bottom: 20px;
+}
+
+.forgot-password-link button {
+  background: none;
+  color: #8064a8;
+  padding: 5px 0;
+  font-size: 14px;
+  border: none;
+  cursor: pointer;
+}
+
+.forgot-password-link button:hover {
+  background: none;
+  color: #684b91;
+  text-decoration: underline;
+}
+
+/* Error Message */
+
+.admin-login-error {
+  color: #d32f2f;
+  background: #fff0f0;
+  padding: 10px;
+  border-radius: 7px;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+/* Success Message */
+
+.admin-login-success {
+  color: #218838;
+  background: #eaf7ed;
+  padding: 10px;
+  border-radius: 7px;
+  margin-bottom: 15px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Resend OTP Button */
+
+.admin-login-card .resend-otp-button {
+  background: transparent;
+  color: #8064a8;
+  border: 1px solid #8064a8;
+  margin-top: 12px;
+}
+
+.admin-login-card .resend-otp-button:hover {
+  background: #f5f0fa;
+}
+
+/* Back to Login Button */
+
+.admin-login-card .back-to-login-button {
+  background: transparent;
+  color: #8064a8;
+  margin-top: 18px;
+  padding: 10px;
+  font-size: 14px;
+}
+
+.admin-login-card .back-to-login-button:hover {
+  background: #f5f0fa;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 480px) {
+  .admin-login-card {
+    padding: 28px 22px;
+  }
+
+  .admin-login-card h1 {
+    font-size: 25px;
+  }
+}
