@@ -9,7 +9,7 @@ import {
 } from 'lucide-react';
 import './AdminOrderManagement.css';
 
-const API_URL = 'http://localhost:8080/api/orders/admin';
+const API_URL = 'https://reglogbackendapp.onrender.com/api/orders/admin';
 
 const STATUSES = [
   'Confirmed',

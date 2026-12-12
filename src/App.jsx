@@ -75,7 +75,7 @@ function AppContent() {
     const token = localStorage.getItem('token');
     if (!token) return;
 
-    fetch('http://localhost:8080/api/cart', {
+    fetch('https://reglogbackendapp.onrender.com/api/cart', {
       method: 'GET',
       headers: {
         Authorization: `Bearer ${token}`
@@ -167,7 +167,7 @@ function AppContent() {
 
     try {
       const response = await fetch(
-        'http://localhost:8080/api/auth/forgot-password',
+        'https://reglogbackendapp.onrender.com/api/auth/forgot-password',
         {
           method: 'POST',
           headers: {
@@ -218,7 +218,7 @@ function AppContent() {
 
     try {
       const response = await fetch(
-        'http://localhost:8080/api/auth/reset-password',
+        'https://reglogbackendapp.onrender.com/api/auth/reset-password',
         {
           method: 'POST',
           headers: {
@@ -267,8 +267,8 @@ function AppContent() {
     const password = formData.get('password');
 
     const url = isSignup
-      ? 'http://localhost:8080/api/auth/register'
-      : 'http://localhost:8080/api/auth/login';
+      ? 'https://reglogbackendapp.onrender.com/api/auth/register'
+      : 'https://reglogbackendapp.onrender.com/api/auth/login';
 
     const data = isSignup
       ? {
@@ -367,7 +367,7 @@ function AppContent() {
 
     try {
       const response = await fetch(
-        'http://localhost:8080/api/orders',
+        'https://reglogbackendapp.onrender.com/api/orders',
         {
           method: 'POST',
           headers: {
@@ -411,7 +411,7 @@ function AppContent() {
       setBuyNowProduct(null);
 
       const ordersResponse = await fetch(
-        'http://localhost:8080/api/orders',
+        'https://reglogbackendapp.onrender.com/api/orders',
         {
           method: 'GET',
           headers: {
@@ -461,7 +461,7 @@ function AppContent() {
 
     try {
       const response = await fetch(
-        'http://localhost:8080/api/orders',
+        'https://reglogbackendapp.onrender.com/api/orders',
         {
           method: 'GET',
           headers: {
@@ -566,7 +566,7 @@ function AppContent() {
 
     try {
       const response = await fetch(
-        'http://localhost:8080/api/orders',
+        'https://reglogbackendapp.onrender.com/api/orders',
         {
           method: 'GET',
           headers: {

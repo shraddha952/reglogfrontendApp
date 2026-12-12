@@ -25,7 +25,7 @@ function AdminLogin({ onLoginSuccess }) {
 
     try {
       const response = await fetch(
-        'http://localhost:8080/api/auth/admin-login',
+        'https://reglogbackendapp.onrender.com/api/auth/admin-login',
         {
           method: 'POST',
           headers: {
@@ -95,7 +95,7 @@ function AdminLogin({ onLoginSuccess }) {
 
     try {
       const response = await fetch(
-        'http://localhost:8080/api/auth/forgot-password',
+        'https://reglogbackendapp.onrender.com/api/auth/forgot-password',
         {
           method: 'POST',
           headers: {
@@ -146,7 +146,7 @@ function AdminLogin({ onLoginSuccess }) {
 
     try {
       const response = await fetch(
-        'http://localhost:8080/api/auth/reset-password',
+        'https://reglogbackendapp.onrender.com/api/auth/reset-password',
         {
           method: 'POST',
           headers: {

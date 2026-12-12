@@ -10,7 +10,7 @@ import {
 } from 'lucide-react';
 import './ProductManagement.css';
 
-const API_URL = 'http://localhost:8080/api/products';
+const API_URL = 'https://reglogbackendapp.onrender.com/api/products';
 
 const emptyProduct = {
   name: '',

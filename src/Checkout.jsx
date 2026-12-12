@@ -304,7 +304,7 @@ function Checkout({
 
       // STEP 1: CREATE RAZORPAY ORDER
       const createResponse = await fetch(
-        'http://localhost:8080/api/payments/create-order',
+        'https://reglogbackendapp.onrender.com/api/payments/create-order',
         {
           method: 'POST',
           headers: {
@@ -397,7 +397,7 @@ function Checkout({
         handler: async (paymentResponse) => {
           try {
             const verifyResponse = await fetch(
-              'http://localhost:8080/api/payments/verify',
+              'https://reglogbackendapp.onrender.com/api/payments/verify',
               {
                 method: 'POST',
                 headers: {

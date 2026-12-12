@@ -20,7 +20,7 @@ function MyOrders({ onBack }) {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
 
-  const API_URL = 'http://localhost:8080/api/orders';
+  const API_URL = 'https://reglogbackendapp.onrender.com/api/orders';
 
   // Fetch logged-in user's orders
   const fetchOrders = async () => {

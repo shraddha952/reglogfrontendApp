@@ -1,7 +1,7 @@
 
 import { useState, useEffect, useCallback } from 'react';
 
-const API_URL = 'http://localhost:8080/api/admin/customers';
+const API_URL = 'https://reglogbackendapp.onrender.com/api/admin/customers';
 
 export default function AdminCustomerManagement() {
 

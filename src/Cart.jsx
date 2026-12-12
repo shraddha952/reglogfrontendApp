@@ -23,7 +23,7 @@ function Cart({
   // FETCH UPDATED CART FROM MYSQL
   const refreshCart = async () => {
     const response = await fetch(
-      'http://localhost:8080/api/cart',
+      'https://reglogbackendapp.onrender.com/api/cart',
       {
         headers: {
           'Authorization': `Bearer ${token}`
@@ -62,7 +62,7 @@ function Cart({
     try {
 
       const response = await fetch(
-        `http://localhost:8080/api/cart/update/${item.cartItemId}`,
+        `https://reglogbackendapp.onrender.com/api/cart/update/${item.cartItemId}`,
         {
           method: 'PUT',
           headers: {
@@ -119,7 +119,7 @@ function Cart({
     try {
 
       const response = await fetch(
-        `http://localhost:8080/api/cart/remove/${item.cartItemId}`,
+        `https://reglogbackendapp.onrender.com/api/cart/remove/${item.cartItemId}`,
         {
           method: 'DELETE',
           headers: {
